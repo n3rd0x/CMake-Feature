@@ -1137,6 +1137,8 @@ endmacro()
 macro(CM_INITIALISE_PROJECT_PATH)
     cm_message_verbose(STATUS "Setup default project paths.")
 
+    set(CMAKE_INCLUDE_CURRENT_DIR ON)
+
     # Parse options.
     set(_oneValueArgs Binary Include Library)
     if(MSVC)
