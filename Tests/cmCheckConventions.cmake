@@ -5,7 +5,7 @@
 #   cmake -P Tests/cmCheckConventions.cmake
 #
 # Checks every .cmake / CMakeLists.txt file of CMake-Feature for the rules in
-# .claude/skills/cmake-feature/SKILL.md:
+# .agents/skills/cmake-feature/SKILL.md:
 #   - .cmake file names start with "cm" (cmCompiler.cmake).
 #   - Commands are defined and called in snake_case: cm_<name> (internal:
 #     cm_internal_<name>); no upper-case definitions, no leading "_". Upper-case

@@ -26,7 +26,7 @@
 #   cm_initialise_cmake_system()
 #
 # Commands are snake_case, defined and called the same way: cm_<name>
-# (internal: cm_internal_<name>). Conventions: .claude/skills/cmake-feature/SKILL.md
+# (internal: cm_internal_<name>). Conventions: .agents/skills/cmake-feature/SKILL.md
 # ************************************************************
 include_guard(GLOBAL)
 

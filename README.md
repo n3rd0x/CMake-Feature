@@ -261,7 +261,7 @@ cm_glob(sources PATTERNS *.cpp)
 ```
 
 The full rules and the workflow for changes are in
-[`.claude/skills/cmake-feature/SKILL.md`](.claude/skills/cmake-feature/SKILL.md);
+[`.agents/skills/cmake-feature/SKILL.md`](.agents/skills/cmake-feature/SKILL.md);
 `cmake -P Tests/cmCheckConventions.cmake` enforces them.
 
 ## Migrating from CMake-Public
